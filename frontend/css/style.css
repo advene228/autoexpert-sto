@@ -835,9 +835,10 @@ img {
 }
 
 .form-disclaimer {
-  font-size: 12px;
-  color: var(--text-muted);
-  line-height: 1.4;
+  font-size: 13px;
+  font-weight: 600;
+  color: #dc2626;
+  line-height: 1.45;
   text-align: center;
 }
 
