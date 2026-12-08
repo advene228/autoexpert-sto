@@ -9,8 +9,10 @@
 
 ## Деплой и ссылки
 
-- **Публичный сайт СТО:** *(будет добавлена после публикации на хостинг)*
-- **Панель диспетчера:** `<URL деплоя>/admin.html` *(ссылка скрыта с главной страницы)*
+- **Публичный сайт СТО:** https://autoexpert-sto.vercel.app/
+- **Панель диспетчера:** https://autoexpert-sto.vercel.app/admin.html *(ссылка скрыта с главной страницы)*
+- **Репозиторий GitHub:** https://github.com/advene228/autoexpert-sto
+- **Стек облачного хостинга:** Vercel (Serverless Express + статика) и Neon (PostgreSQL)
 - **Локально:** `http://localhost:3000/` и `http://localhost:3000/admin.html`
 
 ---
