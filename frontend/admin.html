@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoExpert — Панель управления заявками СТО</title>
+  <link rel="stylesheet" href="css/admin.css">
+  <link rel="stylesheet" href="css/ui-feedback.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="logo-area">
+        <span class="logo-badge">AutoExpert</span>
+        <h1>Панель диспетчера СТО</h1>
+      </div>
+      <div class="header-actions">
+        <a href="index.html" class="btn btn-secondary">← На сайт СТО</a>
+        <button type="button" id="refreshBtn" class="btn btn-secondary">Обновить данные</button>
+        <button type="button" id="toggleCreateBtn" class="btn btn-primary">+ Создать заявку</button>
+      </div>
+    </header>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-title">Всего заявок</div>
+        <div class="stat-value" id="statTotal">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-title">Новые заявки</div>
+        <div class="stat-value" style="color: #93c5fd;" id="statNew">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-title">В ремонте / ТО</div>
+        <div class="stat-value" style="color: #fcd34d;" id="statInWork">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-title">Выполненные</div>
+        <div class="stat-value" style="color: #6ee7b7;" id="statDone">0</div>
+      </div>
+    </div>
+
+    <div id="alertBox" class="alert" role="status" aria-live="polite"></div>
+
+    <div class="form-panel" id="createFormPanel" style="display: none;">
+      <h3 style="margin-bottom: 16px;">Регистрация новой заявки</h3>
+      <form id="newOrderForm" novalidate>
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="newClientName">ФИО Клиента</label>
+            <input type="text" id="newClientName" placeholder="Иван Петров" autocomplete="name" required>
+          </div>
+          <div class="form-field">
+            <label for="newPhone">Номер телефона</label>
+            <input type="tel" id="newPhone" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel" required>
+          </div>
+          <div class="form-field">
+            <label for="newCar">Автомобиль</label>
+            <input type="text" id="newCar" placeholder="Toyota Camry" required>
+          </div>
+          <div class="form-field">
+            <label for="newService">Услуга СТО</label>
+            <select id="newService" required>
+              <option value="">Загрузка услуг...</option>
+            </select>
+          </div>
+        </div>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+          <button type="submit" id="createSubmitBtn" class="btn btn-primary">Создать заявку</button>
+          <button type="button" id="cancelCreateBtn" class="btn btn-secondary">Отмена</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h3 style="font-size: 16px;">Список всех заявок</h3>
+        <div class="filters" id="statusFilters">
+          <button type="button" class="filter-btn active" data-filter="all">Все</button>
+          <button type="button" class="filter-btn" data-filter="новая">Новые</button>
+          <button type="button" class="filter-btn" data-filter="в работе">В работе</button>
+          <button type="button" class="filter-btn" data-filter="завершена">Завершенные</button>
+          <button type="button" class="filter-btn" data-filter="отменена">Отмененные</button>
+        </div>
+      </div>
+
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>№</th>
+              <th>Дата и время</th>
+              <th>Клиент</th>
+              <th>Телефон</th>
+              <th>Автомобиль</th>
+              <th>Услуга</th>
+              <th>Стоимость</th>
+              <th>Статус</th>
+              <th>Действия</th>
+            </tr>
+          </thead>
+          <tbody id="ordersTableBody">
+            <tr>
+              <td colspan="9" class="table-state-cell">
+                <div class="table-loader-wrap">
+                  <progress class="loading-spinner loading-spinner-dark" aria-label="Загрузка заявок"></progress>
+                  <span>Загрузка данных с сервера...</span>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/api-config.js"></script>
+  <script src="js/toast.js"></script>
+  <script src="js/phone-mask.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

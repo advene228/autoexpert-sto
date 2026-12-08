@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoExpert — Автосервис в Усть-Каменогорске</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/ui-feedback.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-container">
+      
+      <a href="#" class="logo" aria-label="AutoExpert Главная">
+        <span class="logo-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 17h14M5 17a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.5l1.5-3h8l1.5 3H19a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2M5 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm14 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/>
+          </svg>
+        </span>
+        <span class="logo-text">Auto<strong>Expert</strong></span>
+      </a>
+
+      <nav class="nav-desktop">
+        <ul class="nav-list">
+          <li><a href="#services" class="nav-link">Услуги</a></li>
+          <li><a href="#advantages" class="nav-link">Преимущества</a></li>
+          <li><a href="#prices" class="nav-link">Цены</a></li>
+          <li><a href="#contacts" class="nav-link">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+77777777777" class="header-phone">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>+7 7777 77-77-77</span>
+        </a>
+        <a href="#order" class="btn btn-primary header-btn">Записаться онлайн</a>
+        
+        <button class="burger-btn" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu" type="button">
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-header">
+      <a href="#" class="logo">
+        <span class="logo-icon">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 17h14M5 17a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.5l1.5-3h8l1.5 3H19a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2M5 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm14 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/>
+          </svg>
+        </span>
+        <span class="logo-text">Auto<strong>Expert</strong></span>
+      </a>
+      <button class="close-btn" id="closeBtn" aria-label="Закрыть меню" type="button">&times;</button>
+    </div>
+
+    <nav class="mobile-nav">
+      <ul class="mobile-nav-list">
+        <li>
+          <a href="#services" class="mobile-nav-link">
+            <span class="nav-num">01</span>
+            <span class="nav-title">Услуги</span>
+            <span class="nav-arrow">&rarr;</span>
+          </a>
+        </li>
+        <li>
+          <a href="#advantages" class="mobile-nav-link">
+            <span class="nav-num">02</span>
+            <span class="nav-title">Преимущества</span>
+            <span class="nav-arrow">&rarr;</span>
+          </a>
+        </li>
+        <li>
+          <a href="#prices" class="mobile-nav-link">
+            <span class="nav-num">03</span>
+            <span class="nav-title">Цены</span>
+            <span class="nav-arrow">&rarr;</span>
+          </a>
+        </li>
+        <li>
+          <a href="#contacts" class="mobile-nav-link">
+            <span class="nav-num">04</span>
+            <span class="nav-title">Контакты</span>
+            <span class="nav-arrow">&rarr;</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="mobile-menu-footer">
+      <a href="tel:+77777777777" class="mobile-phone">+7 7777 77-77-77</a>
+      <a href="#order" class="btn btn-primary btn-block mobile-order-btn">Записаться онлайн</a>
+    </div>
+  </div>
+
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+  <main>
+
+    <section class="hero" id="hero">
+      <div class="container hero-container">
+        
+        <div class="hero-content">
+          <div class="badge">
+            <span class="badge-line"></span>
+            <span>АВТОСЕРВИС В УСТЬ-КАМЕНОГОРСКЕ</span>
+          </div>
+
+          <h1 class="hero-title">Профессиональный ремонт и диагностика авто</h1>
+          
+          <p class="hero-desc">
+            Гарантия на работы 12 месяцев. Профессиональное оборудование и честные цены.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#order" class="btn btn-primary">Записаться на ремонт &rarr;</a>
+            <a href="#services" class="btn btn-secondary">Прайс-лист</a>
+          </div>
+
+          <div class="hero-rating">
+            <div class="avatar-group">
+              <span class="avatar avatar-1">А</span>
+              <span class="avatar avatar-2">М</span>
+              <span class="avatar avatar-3">Д</span>
+            </div>
+            <div class="rating-text">
+              <strong>4,9 из 5</strong>
+              <span>по отзывам клиентов</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-wrapper">
+            <img src="img/hero-mechanic.jpg" alt="Мастер автосервиса AutoExpert за работой" class="hero-img">
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="advantages" id="advantages">
+      <div class="container">
+        <div class="advantages-grid">
+        
+          <div class="advantage-item">
+            <div class="adv-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="M9 12l2 2 4-4"/>
+              </svg>
+            </div>
+            <div class="adv-info">
+              <h3>Гарантия 12 месяцев</h3>
+              <p>Фиксируем в заказ-наряде</p>
+            </div>
+          </div>
+
+          <div class="advantage-item">
+            <div class="adv-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <div class="adv-info">
+              <h3>Точное оборудование</h3>
+              <p>Диагностика без догадок</p>
+            </div>
+          </div>
+
+          <div class="advantage-item">
+            <div class="adv-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <div class="adv-info">
+              <h3>Соблюдаем сроки</h3>
+              <p>Сообщаем о ходе работ</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        
+        <div class="services-header" id="prices">
+          <div class="section-tag">— НАШИ УСЛУГИ</div>
+          <div class="services-headline">
+            <h2 class="section-title">Всё необходимое для вашего автомобиля</h2>
+            <p class="section-subtitle">
+              Работаем по стандартам производителей и заранее согласовываем стоимость.
+            </p>
+          </div>
+        </div>
+
+        <div class="services-grid" id="servicesGrid" aria-live="polite">
+          <div class="loader-box">
+            <progress class="loading-spinner" aria-label="Загрузка каталога услуг"></progress>
+            <p class="loader-text">Загрузка каталога услуг с сервера...</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="booking" id="order">
+      <div class="container booking-container">
+        
+        <div class="booking-info">
+          <div class="section-tag section-tag-light">— ОНЛАЙН-ЗАПИСЬ</div>
+          <h2 class="booking-title">Запишитесь на удобное время</h2>
+          <p class="booking-desc">
+            Оставьте контакты — мастер уточнит детали, рассчитает стоимость и подтвердит запись.
+          </p>
+
+          <ul class="booking-checklist">
+            <li>
+              <span class="check-icon">&#10003;</span>
+              <span>Перезвоним в течение 15 минут</span>
+            </li>
+            <li>
+              <span class="check-icon">&#10003;</span>
+              <span>Без навязанных услуг</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="booking-card">
+          
+          <div class="form-alert" id="formAlert" role="status" aria-live="polite" style="display: none;"></div>
+
+          <form id="orderForm" novalidate>
+            
+            <div class="form-group">
+              <label for="userName">Ваше имя</label>
+              <input type="text" id="userName" name="userName" placeholder="Например, Александр" autocomplete="name" aria-describedby="nameError" required>
+              <span class="error-msg" id="nameError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="userPhone">Номер телефона</label>
+              <input type="tel" id="userPhone" name="userPhone" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel" aria-describedby="phoneError" required>
+              <span class="error-msg" id="phoneError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="userCar">Марка автомобиля</label>
+              <input type="text" id="userCar" name="userCar" placeholder="Например, Toyota Camry" aria-describedby="carError" required>
+              <span class="error-msg" id="carError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="userService">Выбор услуги</label>
+              <select id="userService" name="userService" aria-describedby="serviceError" required disabled>
+                <option value="">Загрузка услуг...</option>
+              </select>
+              <span class="error-msg" id="serviceError"></span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-submit">Отправить заявку &rarr;</button>
+              <p class="form-disclaimer">
+                Учебный демо-проект: сайт не связан с реальным автосервисом, отправленные заявки никуда не передаются и с вами никто связываться не будет.
+              </p>
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="container">
+      
+      <div class="footer-top">
+        
+        <div class="footer-col footer-col-brand">
+          <a href="#" class="logo logo-light">
+            <span class="logo-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 17h14M5 17a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.5l1.5-3h8l1.5 3H19a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2M5 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm14 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/>
+              </svg>
+            </span>
+            <span class="logo-text">Auto<strong>Expert</strong></span>
+          </a>
+        </div>
+
+        <div class="footer-col">
+          <span class="footer-label">НАШ АДРЕС</span>
+          <p class="footer-value">г. Усть-Каменогорск, ул. Бажова, 102</p>
+        </div>
+
+        <div class="footer-col">
+          <span class="footer-label">РЕЖИМ РАБОТЫ</span>
+          <p class="footer-value">Пн-Сб 09:00 – 19:00</p>
+        </div>
+
+        <div class="footer-col">
+          <span class="footer-label">ПОЗВОНИТЬ НАМ</span>
+          <a href="tel:+77777777777" class="footer-phone">+7 7777 77-77-77</a>
+        </div>
+
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 СТО AutoExpert</p>
+        <p class="student-info">Разработано: студент гр. 26-ВТТ-2 Пучеглазов Н. П.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/api-config.js"></script>
+  <script src="js/toast.js"></script>
+  <script src="js/phone-mask.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
